@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Скачать Veles</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+    <meta name="description" content="Скачать Veles — инструкция по установке и настройке. Установщик для Windows 10/11.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="veles.css">
+    <style>
+        .dl-hero {
+            padding-block: 4rem 3.2rem;
+            border-bottom: 1px solid var(--line);
+        }
+        .dl-hero h1 {
+            font-family: "Instrument Serif", serif;
+            font-size: clamp(2.8rem, 8vw, 4.8rem);
+            font-weight: 400;
+            line-height: .95;
+            letter-spacing: -.02em;
+            margin: .35rem 0 1rem;
+        }
+        .dl-lead {
+            color: var(--muted);
+            font-size: 1.08rem;
+            max-width: 40ch;
+            line-height: 1.55;
+            margin-bottom: 1.8rem;
+        }
+        .dl-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .7rem;
+        }
+
+        .guide {
+            padding-block: 3.5rem 2rem;
+        }
+        .guide > .wrap > .eyebrow { margin-bottom: .5rem; }
+        .guide > .wrap > h2 {
+            font-family: "Instrument Serif", serif;
+            font-size: clamp(2rem, 4vw, 2.6rem);
+            font-weight: 400;
+            margin-bottom: .6rem;
+        }
+        .guide-intro {
+            color: var(--muted);
+            font-size: .95rem;
+            max-width: 52ch;
+            margin-bottom: 2.2rem;
+        }
+        .guide-intro a { color: var(--brass); }
+
+        .guide-block {
+            margin-bottom: 1.2rem;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--surface);
+            overflow: hidden;
+        }
+        .guide-block > summary,
+        .guide-head {
+            display: flex;
+            align-items: center;
+            gap: .9rem;
+            padding: 1.15rem 1.35rem;
+            cursor: default;
+        }
+        .guide-num {
+            flex: 0 0 auto;
+            font-family: "Instrument Serif", serif;
+            font-size: 1.25rem;
+            color: var(--brass);
+            opacity: .85;
+            min-width: 1.6rem;
+        }
+        .guide-head h3,
+        .guide-block > summary h3 {
+            margin: 0;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--fg);
+        }
+        .guide-body {
+            padding: 0 1.35rem 1.4rem 1.35rem;
+            border-top: 1px solid var(--line);
+        }
+        .guide-body > *:first-child { margin-top: 1.1rem; }
+        .guide-body p {
+            color: var(--muted);
+            font-size: .93rem;
+            line-height: 1.6;
+            margin: 0 0 .7rem;
+        }
+        .guide-body ul,
+        .guide-body ol {
+            margin: 0 0 .9rem;
+            padding-left: 1.2rem;
+            color: var(--muted);
+            font-size: .93rem;
+            line-height: 1.6;
+        }
+        .guide-body li { margin-bottom: .4rem; }
+        .guide-body li strong { color: var(--fg); font-weight: 600; }
+        .guide-body h4 {
+            margin: 1.35rem 0 .55rem;
+            font-size: .78rem;
+            font-weight: 600;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            color: var(--brass);
+        }
+        .guide-body h4:first-child { margin-top: 1.1rem; }
+        .guide-callout {
+            margin: 1rem 0;
+            padding: .9rem 1rem;
+            border-radius: 10px;
+            border: 1px solid #c4a57444;
+            background: #1a1712;
+            color: var(--muted);
+            font-size: .9rem;
+            line-height: 1.55;
+        }
+        .guide-callout strong { color: var(--fg); }
+        .guide-tip {
+            display: flex;
+            gap: .85rem;
+            align-items: flex-start;
+            margin: 1.15rem 0 1.25rem;
+            padding: 1.05rem 1.15rem;
+            border-radius: 12px;
+            background: #1c1c1f;
+            border: 1px solid var(--line);
+            border-left: 3px solid var(--brass);
+            color: var(--muted);
+            font-size: .9rem;
+            line-height: 1.55;
+        }
+        .guide-tip-icon {
+            flex-shrink: 0;
+            font-size: 1.15rem;
+            line-height: 1.4;
+        }
+        .guide-tip-body { min-width: 0; }
+        .guide-tip-title {
+            margin: 0 0 .4rem;
+            font-size: .95rem;
+            font-weight: 600;
+            color: var(--fg);
+        }
+        .guide-tip p {
+            margin: 0;
+            color: var(--muted);
+            font-size: .9rem;
+            line-height: 1.55;
+        }
+        .guide-tip code {
+            font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+            font-size: .86em;
+            color: var(--brass);
+            background: #141416;
+            padding: .1em .35em;
+            border-radius: 4px;
+        }
+
+        .subcards {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: .75rem;
+            margin: .9rem 0 1rem;
+        }
+        @media (min-width: 720px) {
+            .subcards.two { grid-template-columns: 1fr 1fr; }
+        }
+        .subcard {
+            padding: 1rem 1.05rem;
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            background: var(--bg);
+        }
+        .subcard h5 {
+            margin: 0 0 .45rem;
+            font-size: .95rem;
+            font-weight: 600;
+            color: var(--fg);
+        }
+        .subcard p,
+        .subcard li {
+            color: var(--muted);
+            font-size: .88rem;
+            line-height: 1.55;
+            margin: 0;
+        }
+        .subcard ul {
+            margin: .4rem 0 0;
+            padding-left: 1.1rem;
+        }
+        .subcard li { margin-bottom: .3rem; }
+
+        .dl-bottom {
+            padding-block: 3.5rem 4.5rem;
+            border-top: 1px solid var(--line);
+            background: var(--bg2);
+        }
+        .dl-bottom h2 {
+            font-family: "Instrument Serif", serif;
+            font-size: clamp(1.8rem, 4vw, 2.4rem);
+            font-weight: 400;
+            margin: .3rem 0 1.4rem;
+        }
+        .dl-bottom .dl-secondary {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .65rem;
+            margin-bottom: .9rem;
+        }
+        .dl-bottom .btn-ghost {
+            color: var(--dim);
+            border-color: var(--line);
+            font-size: .88rem;
+            height: 42px;
+        }
+        .dl-bottom .btn-ghost:hover {
+            color: var(--muted);
+            border-color: var(--line2);
+        }
+        .dl-meta {
+            color: var(--dim);
+            font-size: .85rem;
+        }
+
+        @media (max-width: 560px) {
+            .dl-hero { padding-block: 3rem 2.4rem; }
+            .dl-actions { flex-direction: column; align-items: stretch; }
+            .dl-actions .btn { width: 100%; justify-content: center; }
+            .guide-body { padding-left: 1.1rem; padding-right: 1.1rem; }
+            .guide-head, .guide-block > summary { padding: 1rem 1.1rem; }
+            .dl-bottom .dl-secondary { flex-direction: column; }
+            .dl-bottom .btn-ghost { width: 100%; justify-content: center; }
+        }
+    </style>
+</head>
+<body class="is-loading">
+    <header class="top">
+        <nav class="wrap">
+            <a class="wordmark" href="index.html" aria-label="Veles"><i class="mark" aria-hidden="true"></i>ELES</a>
+            <div class="site-switch" aria-label="Раздел">
+                <a href="../index.html" class="site-switch-item">Портфолио</a>
+                <a href="index.html" class="site-switch-item is-on">Veles AI</a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html#features">Возможности</a>
+                <a href="index.html#interface">Интерфейс</a>
+                <a href="index.html#pricing">Тарифы</a>
+                <a class="nav-out" href="https://t.me/VbonqyDeveloper/27">Telegram</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        
+        <section class="dl-hero">
+            <div class="wrap">
+                <p class="eyebrow">Установка</p>
+                <h1>Скачать Veles</h1>
+                <p class="dl-lead">Программа бесплатна для скачивания. Для работы требуется лицензионный ключ.</p>
+                <div class="dl-actions">
+                    <a class="btn btn-fill" href="https://t.me/Твой_Бот" target="_blank" rel="noopener">Купить ключ в Telegram</a>
+                    <a class="btn btn-ghost" href="#download-bottom">Скачать установщик</a>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="guide" id="guide">
+            <div class="wrap">
+                <p class="eyebrow">Документация</p>
+                <h2>Инструкция по установке и настройке</h2>
+                <p class="guide-intro">Если что-то пошло не так — смотрите файл «Частые ошибки.txt» рядом с программой или напишите в поддержку.</p>
+
+                
+                <article class="guide-block">
+                    <div class="guide-head">
+                        <span class="guide-num">01</span>
+                        <h3>Что нужно</h3>
+                    </div>
+                    <div class="guide-body">
+                        <ul>
+                            <li><strong>Система:</strong> 64-битная Windows&nbsp;10 или Windows&nbsp;11.</li>
+                            <li><strong>Место на диске:</strong> для программы и выбранных голосовых моделей. Мастер покажет размер загрузок. Озвучку и распознавание можно скачать позже.</li>
+                            <li><strong>Интернет:</strong> для входа, проверки обновлений и загрузки моделей.</li>
+                            <li><strong>Аккаунт и ключ:</strong> аккаунт Veles и ключ подписки.</li>
+                            <li><strong>Видеокарта:</strong> NVIDIA желательна, но не обязательна. Без неё распознавание речи работает на процессоре — просто медленнее.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                
+                <article class="guide-block">
+                    <div class="guide-head">
+                        <span class="guide-num">02</span>
+                        <h3>Как установить</h3>
+                    </div>
+                    <div class="guide-body">
+                        <ol>
+                            <li>Запустите <strong>VelesSetup.exe</strong>. Если скачали архив <strong>VelesSetup.zip</strong> — сначала извлеките из него установщик.</li>
+                            <li>Дождитесь окончания подготовки установки.</li>
+                            <li>Выберите папку. По умолчанию: <strong>C:\Users\&lt;имя&gt;\AppData\Local\Programs\Veles</strong> — подходит в большинстве случаев.</li>
+                            <li>Галочка «Ярлык на рабочем столе» — по желанию.</li>
+                            <li>Если программу раньше удалили, а данные оставили, установщик спросит:
+                                <ul>
+                                    <li><strong>«Установить с текущими данными»</strong> — сохранятся настройки, вход, чаты и скачанные модели;</li>
+                                    <li><strong>«Установить с чистого листа»</strong> — всё старое удалится, настройка начнётся заново.</li>
+                                </ul>
+                            </li>
+                            <li>Нажмите <strong>«Запустить Veles»</strong>.</li>
+                            <li>Войдите в аккаунт или зарегистрируйтесь (на почту придёт код). Активируйте ключ подписки.</li>
+                        </ol>
+                        <div class="guide-callout">
+                            <strong>Важно.</strong> Один компьютер — один аккаунт. Подписка работает только на этом ПК; второй аккаунт на нём создать нельзя. Перенести аккаунт на другой компьютер или после переустановки Windows может поддержка.
+                        </div>
+                        <p>Дальше — настройка из трёх шагов.</p>
+                    </div>
+                </article>
+
+                
+                <article class="guide-block">
+                    <div class="guide-head">
+                        <span class="guide-num">03</span>
+                        <h3>Настройка: шаг 1 — нейросеть</h3>
+                    </div>
+                    <div class="guide-body">
+                        <p>Это «мозг» Велеса. Сервисы разложены по группам — выберите один, заполните поля и нажмите <strong>«Проверить связь»</strong>. Дальше пустит только с работающей моделью.</p>
+                        <p>Под каждым сервисом есть ссылка «Где взять ключ →», а под полем «Модель» — кнопки с популярными моделями: нажмите на любую, и имя подставится само.</p>
+
+                        <h4>А) На этом компьютере</h4>
+                        <p>После загрузки модели Ollama и LM Studio обрабатывают запросы локально.</p>
+                        <div class="subcards two">
+                            <div class="subcard">
+                                <h5>Ollama (рекомендуем)</h5>
+                                <ul>
+                                    <li>Нажмите «Скачать Ollama →» и установите.</li>
+                                    <li>Veles подскажет модель под вашу видеокарту.</li>
+                                    <li>Нажмите «Скопировать», откройте командную строку (<strong>Win+R → cmd → Enter</strong>), вставьте команду и нажмите Enter.</li>
+                                    <li>В Veles нажмите «Подставить …» и «Проверить связь».</li>
+                                </ul>
+                            </div>
+                            <div class="subcard">
+                                <h5>LM Studio</h5>
+                                <ul>
+                                    <li>Установите LM Studio и скачайте модель.</li>
+                                    <li>Во вкладке Developer нажмите «Start Server».</li>
+                                    <li>В Veles впишите имя модели и проверьте связь.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <h4>Б) Облачные сервисы</h4>
+                        <p>Проверьте доступность кнопкой «Проверить связь».</p>
+                        <ul>
+                            <li><strong>OpenRouter</strong> — API-ключ и полный идентификатор модели.</li>
+                            <li><strong>YandexGPT</strong> — «ID каталога» и «API-ключ».</li>
+                            <li><strong>GigaChat</strong> — ключ авторизации проекта GigaChat API.</li>
+                            <li><strong>Timeweb AI</strong> — API-ключ из панели Timeweb Cloud.</li>
+                            <li><strong>Timeweb Agent</strong> — «ID агента» и «Токен агента».</li>
+                        </ul>
+
+                        <div class="guide-tip" role="note">
+                            <span class="guide-tip-icon" aria-hidden="true">💡</span>
+                            <div class="guide-tip-body">
+                                <p class="guide-tip-title">Если готовый сервис перестал работать</p>
+                                <p>Провайдеры (OpenRouter, Яндекс, GigaChat и др.) часто меняют адреса API или названия моделей. Если при проверке связи вы получаете ошибку, не ждите обновлений программы. Используйте ручной режим «Свой адрес» (пункт В). Просто впишите туда актуальный URL (обычно заканчивается на <code>/v1</code>), ваш API-ключ и точное название модели. Это полностью рабочий и независимый способ подключить любую нейросеть, даже если встроенные пресеты устарели.</p>
+                            </div>
+                        </div>
+
+                        <h4>В) Свой адрес</h4>
+                        <p>Сервис с совместимым API. Впишите адрес (обычно заканчивается на <strong>/v1</strong>), ключ (если нужен) и имя модели.</p>
+
+                        <h4>Ползунки под формой</h4>
+                        <ul>
+                            <li><strong>Контекст</strong> — сколько переписки модель помнит (32k обычно хватает).</li>
+                            <li><strong>Температура</strong> — ниже = точнее, выше = разнообразнее (обычно 0.7).</li>
+                        </ul>
+                    </div>
+                </article>
+
+                
+                <article class="guide-block">
+                    <div class="guide-head">
+                        <span class="guide-num">04</span>
+                        <h3>Настройка: шаг 2 — голос</h3>
+                    </div>
+                    <div class="guide-body">
+                        <p>Нажмите <strong>«Скачать голос»</strong>, дождитесь сообщения «Голос установлен» и нажмите <strong>«Послушать голос»</strong>.</p>
+                        <p>Английская часть входит в загрузку. Кнопка <strong>«Позже»</strong> позволяет продолжить настройку с текстовыми ответами.</p>
+                    </div>
+                </article>
+
+                
+                <article class="guide-block">
+                    <div class="guide-head">
+                        <span class="guide-num">05</span>
+                        <h3>Настройка: шаг 3 — распознавание речи</h3>
+                    </div>
+                    <div class="guide-body">
+                        <p>При обнаружении NVIDIA доступны наборы <strong>«Medium + Base»</strong> и <strong>«Large v3 Turbo + Base»</strong>. На ПК без NVIDIA мастер предлагает Base или Medium для процессора.</p>
+                        <ol>
+                            <li>Нажмите <strong>«Скачать и установить»</strong>.</li>
+                            <li>Дождитесь окончания и нажмите <strong>«Готово»</strong>.</li>
+                        </ol>
+                        <p>После установки включите <strong>«Слушать „Велес“»</strong> в «Настройки → AI настройки» и скажите: «Велес, сколько времени?».</p>
+                    </div>
+                </article>
+
+                
+                <article class="guide-block">
+                    <div class="guide-head">
+                        <span class="guide-num">06</span>
+                        <h3>Полезные настройки после установки</h3>
+                    </div>
+                    <div class="guide-body">
+                        <ul>
+                            <li><strong>Уровень самостоятельности</strong> — «Настройки → AI настройки» (спрашивать перед действием или выполнять сразу).</li>
+                            <li><strong>Горячая клавиша</strong> для голосового ввода без обращения «Велес».</li>
+                            <li><strong>Словарь ударений</strong> и громкость/скорость речи — «AI → Голос».</li>
+                            <li><strong>Оформление и темы</strong> — «Настройки → Внешний вид».</li>
+                        </ul>
+                    </div>
+                </article>
+
+                
+                <article class="guide-block">
+                    <div class="guide-head">
+                        <span class="guide-num">07</span>
+                        <h3>Как закрыть и как удалить</h3>
+                    </div>
+                    <div class="guide-body">
+                        <h4>Как закрыть</h4>
+                        <p>Крестик убирает Veles в трей. Выйти полностью — правой кнопкой по значку в трее → <strong>«Выход»</strong>.</p>
+                        <h4>Как удалить</h4>
+                        <p>Параметры Windows → Приложения → Установленные приложения → Veles → Удалить. Галочка <strong>«Удалить также мои данные»</strong> стирает настройки и модели.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        
+        <section class="dl-bottom" id="download-bottom">
+            <div class="wrap">
+                <p class="eyebrow">Файлы</p>
+                <h2>Скачать программу</h2>
+                <div class="dl-secondary">
+                    <a class="btn btn-ghost" href="https://github.com/vbonqy-dev/veles-updates/releases/latest/download/VelesSetup.exe" rel="noopener">Скачать установщик (.exe)</a>
+                    <a class="btn btn-ghost" href="https://github.com/vbonqy-dev/veles-updates" target="_blank" rel="noopener">Скачать с GitHub</a>
+                </div>
+                <p class="dl-meta">Windows 10 / 11 · 64-бит</p>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap foot-grid">
+            <div class="foot-brand">
+                <a class="wordmark" href="index.html" aria-label="Veles"><i class="mark" aria-hidden="true"></i>ELES</a>
+                <p class="foot-copy">© 2026 Veles · Vbonqy</p>
+                <p class="foot-legal">Самозанятый Белоусов Павел Алексеевич<br>ИНН: 212304787988</p>
+            </div>
+            <div class="foot-col">
+                <h4>Продукт</h4>
+                <a href="../index.html">Портфолио</a>
+                <a href="index.html">Главная</a>
+                <a href="index.html#features">Возможности</a>
+                <a href="index.html#interface">Интерфейс</a>
+                <a href="index.html#pricing">Тарифы</a>
+                <a href="download.html">Скачать</a>
+            </div>
+            <div class="foot-col">
+                <h4>Правовая информация</h4>
+                <a href="oferta.html">Публичная оферта</a>
+                <a href="privacy.html">Политика конфиденциальности</a>
+                <a href="delivery.html">Оплата и доставка</a>
+            </div>
+            <div class="foot-col">
+                <h4>Ссылки</h4>
+                <a href="https://t.me/VbonqyDeveloper" target="_blank" rel="noopener">Telegram</a>
+                <a href="https://github.com/vbonqy-dev" target="_blank" rel="noopener">GitHub</a>
+                <a href="mailto:vbonqydev@gmail.com">Поддержка</a>
+            </div>
+        </div>
+    </footer>
+
+<div class="page-loader" id="page-loader" aria-hidden="true">
+    <div class="page-loader-inner">
+        <i class="mark mark-loader" aria-hidden="true"></i>
+        <span class="page-loader-text">Veles</span>
+    </div>
+</div>
+
+</body>
+</html>

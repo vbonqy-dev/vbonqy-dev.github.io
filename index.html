@@ -68,7 +68,7 @@
     }
     </script>
 </head>
-<body>
+<body class="is-loading">
     <div class="bg-glow" aria-hidden="true"></div>
 
     <header class="header" id="header">
@@ -77,11 +77,14 @@
                 <span class="studio-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
                 <span aria-hidden="true">vb<span class="studio-slash">/</span>nqy</span>
             </a>
+            <div class="site-switch" aria-label="Раздел">
+                <a href="index.html" class="site-switch-item is-on">Портфолио</a>
+                <a href="veles/index.html" class="site-switch-item">Veles AI</a>
+            </div>
             <nav class="nav" id="nav">
                 <a href="#home" class="nav-link active">Главная</a>
                 <a href="#projects" class="nav-link">Проекты</a>
                 <a href="#about" class="nav-link">Обо мне</a>
-                <a href="https://t.me/VbonqyDeveloper/27" class="nav-link" target="_blank" rel="noopener">Veles AI</a>
                 <a href="#contact" class="nav-link">Контакты</a>
             </nav>
             <button class="burger" id="burger" aria-controls="mobile-menu" aria-label="Меню" aria-expanded="false">
@@ -93,8 +96,9 @@
             <a href="#home">Главная</a>
             <a href="#projects">Проекты</a>
             <a href="#about">Обо мне</a>
-            <a href="https://t.me/VbonqyDeveloper/27" target="_blank" rel="noopener">Veles AI</a>
             <a href="#contact">Контакты</a>
+            <a href="veles/index.html">Veles AI</a>
+            <a href="index.html">Портфолио</a>
         </div>
     </header>
 
@@ -104,7 +108,7 @@
                 <div class="hero-content">
                     <p class="hero-label">Портфолио разработчика</p>
                     <h1>Vbonqy<span>.</span></h1>
-                    <p class="hero-desc">Пишу программы для ПК, веб-приложения и инструменты для разработчиков. Сейчас создаю <a href="https://t.me/VbonqyDeveloper/27" target="_blank" rel="noopener">Veles</a> — ИИ-ассистента с ядром на C++.</p>
+                    <p class="hero-desc">Пишу программы для ПК, веб-приложения и инструменты для разработчиков. Сейчас создаю <a href="veles/index.html">Veles</a> — ИИ-ассистента с ядром на C++.</p>
                     <div class="hero-actions">
                         <a href="#projects" class="btn btn-primary">Смотреть проекты</a>
                         <a href="#contact" class="btn btn-ghost">Связаться</a>
@@ -145,7 +149,7 @@
                             <span>Python</span>
                             <span>AI</span>
                         </div>
-                        <a class="btn btn-primary project-button" href="https://t.me/VbonqyDeveloper/27" target="_blank" rel="noopener">Ход разработки</a>
+                        <a class="btn btn-primary project-button" href="veles/index.html">Сайт Veles</a>
                         <a href="https://t.me/VbonqyDeveloper/27" class="link" target="_blank" rel="noopener">
                             Статус разработки
                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -154,8 +158,8 @@
                 </article>
                 
             <div class="project-slots">
-                    <article class="project-slot" aria-label="Место для будущего проекта"><!--Однажды--></article>
-                    <article class="project-slot" aria-label="Место для будущего проекта"><!--Однажды--></article>
+                    <article class="project-slot" aria-label="Место для будущего проекта"></article>
+                    <article class="project-slot" aria-label="Место для будущего проекта"></article>
                 </div>
             </div>
         </section>
@@ -239,11 +243,46 @@
     </main>
 
     <footer class="footer">
-        <div class="container footer-inner">
-            <span>© 2026 Vbonqy · Самозанятый Белоусов Павел Алексеевич, ИНН: 212304787988</span>
-            <span class="footer-note">Портфолио разработчика</span>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="studio-sign footer-logo" aria-label="Vbonqy">
+                    <span class="studio-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span aria-hidden="true">vb<span class="studio-slash">/</span>nqy</span>
+                </a>
+                <p class="footer-copy">© 2026 Vbonqy</p>
+                <p class="footer-legal">Самозанятый Белоусов Павел Алексеевич<br>ИНН: 212304787988</p>
+            </div>
+            <div class="footer-col">
+                <h4>Разделы</h4>
+                <a href="#home">Главная</a>
+                <a href="#projects">Проекты</a>
+                <a href="#about">Обо мне</a>
+                <a href="#contact">Контакты</a>
+            </div>
+            <div class="footer-col">
+                <h4>Veles AI</h4>
+                <a href="veles/index.html">Сайт продукта</a>
+                <a href="veles/download.html">Скачать</a>
+                <a href="veles/oferta.html">Оферта</a>
+                <a href="veles/privacy.html">Политика ПДн</a>
+                <a href="veles/delivery.html">Оплата и доставка</a>
+            </div>
+            <div class="footer-col">
+                <h4>Связь</h4>
+                <a href="https://t.me/VbonqyDeveloper" target="_blank" rel="noopener">Telegram</a>
+                <a href="https://github.com/vbonqy-dev" target="_blank" rel="noopener">GitHub</a>
+                <a href="mailto:vbonqydev@gmail.com">Email</a>
+            </div>
         </div>
     </footer>
+
+    
+<div class="page-loader" id="page-loader" aria-hidden="true">
+    <div class="page-loader-inner">
+        <span class="studio-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="page-loader-text">vbonqy</span>
+    </div>
+</div>
 
     <script src="script.js"></script>
 </body>
