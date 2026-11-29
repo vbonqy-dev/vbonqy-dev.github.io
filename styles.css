@@ -840,12 +840,16 @@ img {
     display: grid;
     place-items: center;
     background: #0a0a0b;
-    transition: opacity .55s ease, visibility .55s ease;
-}
-.page-loader.is-done {
-    opacity: 0;
-    visibility: hidden;
     pointer-events: none;
+    visibility: hidden;
+    animation: introFade .48s ease-out;
+}
+@keyframes introFade {
+    0%, 30% { visibility: visible; opacity: 1; }
+    100% { visibility: visible; opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .page-loader { animation: none; }
 }
 .page-loader-inner {
     display: flex;
@@ -865,7 +869,7 @@ img {
 }
 html { scroll-behavior: smooth; }
 body { transition: opacity .35s ease; }
-body.is-leaving { opacity: 0; }
+
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .page-loader-inner { animation: none; }
