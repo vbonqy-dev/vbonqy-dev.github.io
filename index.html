@@ -1,282 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Vbonqy — разработчик | Veles AI</title>
-    <meta name="description" content="Vbonqy — разработчик. Veles (Велес) — ИИ-компаньон для ПК на C++ и Python. Портфолио и контакты.">
-    <meta name="theme-color" content="#0a0a0b">
-    <link rel="canonical" href="https://vbonqy-dev.github.io/">
-    <link rel="icon" type="image/png" href="src/logo.png">
-    <link rel="stylesheet" href="styles.css">
-
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://vbonqy-dev.github.io/">
-    <meta property="og:title" content="Vbonqy — разработчик | Veles AI">
-    <meta property="og:description" content="Veles — ИИ-компаньон для ПК. Портфолио Vbonqy.">
-    <meta property="og:image" content="https://vbonqy-dev.github.io/src/logo.png">
-    <meta property="og:locale" content="ru_RU">
-    <meta name="author" content="Vbonqy">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta property="og:site_name" content="Vbonqy">
-    <meta property="og:image:alt" content="Vbonqy logo">
-    <meta name="yandex-verification" content="6c252c1020589ca4" />
-    <meta name="google-site-verification" content="c2U54ix5wzshNVOgCCPHDFOPwWBII7v500rBr081Ic8" />
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Vbonqy — разработчик | Veles AI">
-    <meta name="twitter:description" content="Veles (Велес) — ИИ-компаньон для ПК. Портфолио Vbonqy / Vbonqydev.">
-    <meta name="twitter:image" content="https://vbonqy-dev.github.io/src/logo.png">
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Person",
-          "@id": "https://vbonqy-dev.github.io/#person",
-          "name": "Vbonqy",
-          "alternateName": ["Vbonqydev", "vbonqy-dev", "Vbonqy Developer"],
-          "url": "https://vbonqy-dev.github.io/",
-          "sameAs": [
-            "https://github.com/vbonqy-dev",
-            "https://t.me/VbonqyDeveloper"
-          ],
-          "jobTitle": "Developer",
-          "description": "Разработчик программ, веб-приложений и инструментов для разработчиков. Автор Veles — ИИ-компаньона для ПК.",
-          "knowsAbout": ["C++", "Python", "JavaScript", "веб-разработка", "ИИ-ассистенты"]
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://vbonqy-dev.github.io/#website",
-          "url": "https://vbonqy-dev.github.io/",
-          "name": "Vbonqy — разработчик",
-          "description": "Портфолио Vbonqy. Проект Veles (Велес) — ИИ-компаньон для ПК.",
-          "publisher": { "@id": "https://vbonqy-dev.github.io/#person" },
-          "inLanguage": "ru"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "name": "Veles",
-          "alternateName": ["Veles AI", "Велес", "Велес ИИ", "VELES"],
-          "applicationCategory": "UtilitiesApplication",
-          "operatingSystem": "Windows, Linux, macOS",
-          "description": "Veles (Велес) — ИИ-компаньон для ПК с ядром на C++. Автоматизация, запуск приложений, работа с файлами и низкоуровневое взаимодействие с ОС. Сочетает скорость нативного приложения с гибкостью ИИ-ассистента.",
-          "author": { "@id": "https://vbonqy-dev.github.io/#person" },
-          "creator": { "@id": "https://vbonqy-dev.github.io/#person" }
-        }
-      ]
-    }
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vbonqy — разработчик Veles</title>
+  <meta name="description" content="Портфолио Vbonqy. Приложения для Windows, веб-разработка и Veles — голосовой ИИ-ассистент для ПК.">
+  <meta name="theme-color" content="#07070c">
+  <link rel="canonical" href="https://vbonqy-dev.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vbonqy — разработчик Veles">
+  <meta property="og:description" content="Создаю приложения для Windows и веба. Мой главный проект — голосовой ассистент Veles.">
+  <meta property="og:image" content="https://vbonqy-dev.github.io/src/horizon.png">
+  <meta property="og:url" content="https://vbonqy-dev.github.io/">
+  <link rel="icon" href="src/sign.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="src/horizon.png">
+  <link rel="preload" as="font" href="src/Montserrat.ttf" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Vbonqy","url":"https://vbonqy-dev.github.io/","sameAs":["https://github.com/vbonqy-dev","https://t.me/VbonqyDeveloper"],"knowsAbout":["C++","Python","JavaScript"],"subjectOf":{"@type":"SoftwareApplication","name":"Veles","operatingSystem":"Windows","applicationCategory":"UtilitiesApplication","url":"https://veles-assistant.ru/"}}
+  </script>
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <div class="bg-glow" aria-hidden="true"></div>
-
-    <header class="header" id="header">
-        <div class="container header-inner">
-            <a href="#home" class="studio-sign" aria-label="Vbonqy — на главную">
-                <span class="studio-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
-                <span aria-hidden="true">vb<span class="studio-slash">/</span>nqy</span>
-            </a>
-            <div class="site-switch" aria-label="Раздел">
-                <a href="index.html" class="site-switch-item is-on">Портфолио</a>
-                <a href="https://veles-assistant.ru/" class="site-switch-item">Veles AI</a>
-            </div>
-            <nav class="nav" id="nav">
-                <a href="#home" class="nav-link active">Главная</a>
-                <a href="#projects" class="nav-link">Проекты</a>
-                <a href="#about" class="nav-link">Обо мне</a>
-                <a href="#contact" class="nav-link">Контакты</a>
-            </nav>
-            <button class="burger" id="burger" aria-controls="mobile-menu" aria-label="Меню" aria-expanded="false">
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-        <div class="mobile-menu" id="mobile-menu">
-            <a href="#home">Главная</a>
-            <a href="#projects">Проекты</a>
-            <a href="#about">Обо мне</a>
-            <a href="#contact">Контакты</a>
-            <a href="https://veles-assistant.ru/">Veles AI</a>
-            <a href="index.html">Портфолио</a>
-        </div>
-    </header>
-
-    <main>
-        <section id="home" class="hero">
-            <div class="container hero-inner">
-                <div class="hero-content">
-                    <p class="hero-label">Портфолио разработчика</p>
-                    <h1>Vbonqy<span>.</span></h1>
-                    <p class="hero-desc">Пишу программы для ПК, веб-приложения и инструменты для разработчиков. Сейчас создаю <a href="https://veles-assistant.ru/">Veles</a> — ИИ-ассистента с ядром на C++.</p>
-                    <div class="hero-actions">
-                        <a href="#projects" class="btn btn-primary">Смотреть проекты</a>
-                        <a href="#contact" class="btn btn-ghost">Связаться</a>
-                    </div>
-                </div>
-                <div class="portrait" aria-hidden="true">
-                    <img src="src/ava.png" alt="" width="300" height="300">
-                    <span class="signature">@vbonqy-dev</span>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="section">
-            <div class="container">
-                <div class="section-head">
-                    <span class="section-tag">01</span>
-                    <h2>Проекты</h2>
-                </div>
-
-                <article class="project featured">
-                    <div class="project-visual">
-                        <img src="src/veles-home.png" alt="Интерфейс Veles AI">
-                    </div>
-                    <div class="project-info">
-                        <div class="project-meta">
-                            <span class="badge">В разработке</span>
-                            <span class="year">2026</span>
-                        </div>
-                        <h3>Veles — ИИ-компаньон</h3>
-                        <p class="project-desc">Настольный ИИ-ассистент для Windows. Открывает приложения, работает с файлами и принимает голосовые команды. Для ответов можно подключить облачный сервис или настроить локальную модель на своём ПК.</p>
-                        <div class="tags">
-                            <span>C++</span>
-                            <span>Python</span>
-                            <span>AI</span>
-                        </div>
-                        <a class="btn btn-primary project-button" href="https://veles-assistant.ru/">Сайт Veles</a>
-                        <a href="https://t.me/VbonqyDeveloper/27" class="link" target="_blank" rel="noopener">
-                            Статус разработки
-                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                        </a>
-                    </div>
-                </article>
-                
-            
-            </div>
-        </section>
-
-        <section id="about" class="section section-alt">
-            <div class="container">
-                <div class="section-head">
-                    <span class="section-tag">02</span>
-                    <h2>Обо мне</h2>
-                </div>
-                <div class="about-grid">
-                    <div class="about-text">
-                        <p>
-                            Привет, я <strong>Vbonqy</strong> — студент. Больше двух лет пишу бэкенд,
-                             инструменты для разработчиков, веб-сайты и веб-приложения.
-                        </p>
-                        <p>
-                            Сейчас основной фокус — <strong>Veles</strong>: ИИ-компаньон, 
-                            который живёт прямо в системе и помогает автоматизировать 
-                            рутину. Ядро на C++ для максимальной производительности 
-                            и глубокой интеграции с ОС.
-                        </p>
-                        <p>
-                            Интересуюсь системным программированием, ИИ-агентами 
-                            и созданием удобных инструментов, позволяющих автоматизировать быт.
-                        </p>
-                    </div>
-                    <div class="skills">
-                        <h4>Стек</h4>
-                        <ul>
-                            <li><span>C++</span><span class="skill-bar"><i style="--w:85%"></i></span></li>
-                            <li><span>Python</span><span class="skill-bar"><i style="--w:33%"></i></span></li>
-                            <li><span>JavaScript</span><span class="skill-bar"><i style="--w:70%"></i></span></li>
-                            <li><span>Web</span><span class="skill-bar"><i style="--w:60%"></i></span></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="container">
-                <div class="section-head">
-                    <span class="section-tag">03</span>
-                    <h2>Контакты</h2>
-                </div>
-                <div class="contact-block">
-                    <p class="contact-lead">Есть идея или вопрос? Пишите.</p>
-                    <div class="contact-links">
-                        <a href="https://t.me/VbonqyDeveloper" class="contact-card" target="_blank" rel="noopener">
-                            <div class="contact-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.09.13.21.14.27-.01.06-.01.13-.02.2z"/></svg>
-                            </div>
-                            <div>
-                                <strong>Telegram</strong>
-                                <span>@VbonqyDeveloper</span>
-                            </div>
-                        </a>
-                        <a href="https://github.com/vbonqy-dev" class="contact-card" target="_blank" rel="noopener">
-                            <div class="contact-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
-                            </div>
-                            <div>
-                                <strong>GitHub</strong>
-                                <span>vbonqy-dev</span>
-                            </div>
-                        </a>
-                        <a href="mailto:vbonqydev@gmail.com" class="contact-card" target="_blank" rel="noopener">
-                            <div class="contact-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-                            </div>
-                            <div>
-                                <strong>Gmail</strong>
-                                <span>vbonqydev@gmail.com</span>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container footer-grid">
-            <div class="footer-brand">
-                <a href="#home" class="studio-sign footer-logo" aria-label="Vbonqy">
-                    <span class="studio-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
-                    <span aria-hidden="true">vb<span class="studio-slash">/</span>nqy</span>
-                </a>
-                <p class="footer-copy">© 2026 Vbonqy</p>
-                <p class="footer-legal">Самозанятый Белоусов Павел Алексеевич<br>ИНН: 212304787988</p>
-            </div>
-            <div class="footer-col">
-                <h4>Разделы</h4>
-                <a href="#home">Главная</a>
-                <a href="#projects">Проекты</a>
-                <a href="#about">Обо мне</a>
-                <a href="#contact">Контакты</a>
-            </div>
-            <div class="footer-col">
-                <h4>Veles AI</h4>
-                <a href="https://veles-assistant.ru/">Сайт продукта</a>
-                <a href="https://veles-assistant.ru/download.html">Скачать</a>
-                <a href="https://veles-assistant.ru/privacy.html">Политика конфиденциальности</a>
-<a href="https://veles-assistant.ru/terms.html">Пользовательское соглашение</a>
-<a href="https://veles-assistant.ru/oferta.html">Публичная оферта</a>
-<a href="https://veles-assistant.ru/delivery.html">Оплата и доставка</a>
-            </div>
-            <div class="footer-col">
-                <h4>Связь</h4>
-                <a href="https://t.me/VbonqyDeveloper" target="_blank" rel="noopener">Telegram</a>
-                <a href="https://github.com/vbonqy-dev" target="_blank" rel="noopener">GitHub</a>
-                <a href="mailto:vbonqydev@gmail.com">Email</a>
-            </div>
-        </div>
-    </footer>
-
-    
-<div class="page-loader" id="page-loader" aria-hidden="true">
-    <div class="page-loader-inner">
-        <span class="studio-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="page-loader-text">vbonqy</span>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 6v12m8-12v12"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8Z"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 5c0-1.3-.8-2-2-2H5a2 2 0 0 0-2 2v10c0 1.2.8 2 2 2"/></symbol>
+</svg>
+<a class="skip" href="#projects">Перейти к проекту</a>
+<header id="header">
+  <div class="wrap bar">
+    <a class="word" href="#home" aria-label="Vbonqy, главная"><img width="34" height="34" src="src/sign.svg" alt=""><span>vb<i>/</i>nqy</span></a>
+    <nav id="menu" aria-label="Разделы">
+      <a href="#home" aria-current="location">Главная</a><a href="#projects">Проекты</a><a href="#about">Обо мне</a>
+    </nav>
+    <a class="contact-link" href="#contact">Связаться <svg><use href="#out"/></svg></a>
+    <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+  <section class="intro" id="home" aria-labelledby="name">
+    <div class="scene" aria-hidden="true">
+      <img src="src/horizon.png" alt="" fetchpriority="high" width="1858" height="846">
+      <canvas></canvas>
     </div>
-</div>
-
-    <script src="script.js"></script>
+    <div class="wrap lead">
+      <h1 id="name">Vbonqy<span>.</span></h1>
+      <p>Разрабатываю приложения для Windows и&nbsp;веба. Сейчас работаю над голосовым ассистентом <a href="#projects">Veles</a>.</p>
+      <div class="actions">
+        <a class="primary" href="#projects">Мой проект <svg><use href="#down"/></svg></a>
+        <a class="bare" href="https://github.com/vbonqy-dev" target="_blank" rel="noopener">GitHub <svg><use href="#out"/></svg></a>
+      </div>
+    </div>
+    <div class="wrap control">
+      <a href="#projects" class="scroll"><span></span>Листайте вниз</a>
+      <button class="circle motion" hidden aria-label="Приостановить анимацию"><svg><use href="#pause"/></svg></button>
+    </div>
+  </section>
+  <section class="work wrap" id="projects" aria-labelledby="workname">
+    <div class="project-text">
+      <h2 id="workname">Veles<span>.</span></h2>
+      <p class="platform">Windows 10 и 11 <span></span> Бета-версия</p>
+      <p>Голосовой ИИ-ассистент для ПК. Открывает приложения, управляет музыкой и&nbsp;запоминает, о&nbsp;чём напомнить. Можно подключить облачную модель или запустить свою локально.</p>
+      <div class="actions">
+        <a class="primary" href="https://veles-assistant.ru/" target="_blank" rel="noopener">Сайт Veles <svg><use href="#out"/></svg></a>
+        <a class="bare" href="https://github.com/vbonqy-dev/veles-updates/releases/latest" target="_blank" rel="noopener">Скачать <svg><use href="#out"/></svg></a>
+      </div>
+    </div>
+    <div class="gallery">
+      <button type="button" class="frame" aria-label="Развернуть снимок интерфейса">
+        <img src="src/veles-home.png" width="1152" height="736" loading="lazy" alt="Главная Veles с плеером и ближайшими событиями">
+        <span class="circle"><svg><use href="#expand"/></svg></span>
+      </button>
+      <div class="switches" role="group" aria-label="Скриншоты Veles">
+        <button aria-pressed="true" data-image="veles-home" data-alt="Главная Veles с плеером и ближайшими событиями">Главная</button>
+        <button aria-pressed="false" data-image="conversation" data-alt="Голосовой разговор с Велесом и история чата">Разговор</button>
+        <button aria-pressed="false" data-image="modules" data-alt="Голосовая команда с выбором действия в Модулях">Модули</button>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="wrap about" aria-labelledby="about-title">
+    <h2 id="about-title">Обо мне<span>.</span></h2>
+    <div>
+      <p>Я Павел, в сети — Vbonqy. Учусь и&nbsp;больше двух лет пишу серверный код, приложения и&nbsp;инструменты для разработчиков.</p>
+      <p>В Veles соединяю распознавание речи, языковые модели и&nbsp;управление Windows. Ядро ассистента написано на&nbsp;C++, интерфейс — на&nbsp;Qt.</p>
+      <ul aria-label="Технологии"><li>C++</li><li>Qt</li><li>Python</li><li>JavaScript</li></ul>
+    </div>
+  </section>
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Связаться<span>.</span></h2>
+      <div class="mail">
+        <a href="mailto:vbonqydev@gmail.com">vbonqydev@gmail.com</a>
+        <button hidden type="button" class="circle copy" aria-label="Скопировать адрес почты"><svg><use href="#copy"/></svg></button>
+        <span role="status"></span>
+      </div>
+      <div class="actions">
+        <a class="bare" href="https://t.me/VbonqyDeveloper" target="_blank" rel="noopener">Telegram <svg><use href="#out"/></svg></a>
+        <a class="bare" href="https://github.com/vbonqy-dev" target="_blank" rel="noopener">GitHub <svg><use href="#out"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="word" href="#home" aria-label="Vbonqy, главная"><img width="34" height="34" src="src/sign.svg" alt=""><span>vb<i>/</i>nqy</span></a>
+      <a href="#home" class="top">Наверх <svg><use href="#down"/></svg></a>
+    </div>
+    <div class="foot-bottom">
+      <small>Самозанятый Белоусов Павел Алексеевич<br>ИНН 212304787988</small>
+      <nav aria-label="Документы Veles">
+        <a href="https://veles-assistant.ru/terms.html">Соглашение</a>
+        <a href="https://veles-assistant.ru/privacy.html">Конфиденциальность</a>
+        <a href="https://veles-assistant.ru/oferta.html">Оферта</a>
+        <a href="https://veles-assistant.ru/delivery.html">Оплата и доставка</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<dialog aria-label="Снимок интерфейса Veles"><img alt=""><button type="button" class="circle" aria-label="Закрыть"><svg><use href="#close"/></svg></button></dialog>
 </body>
 </html>
